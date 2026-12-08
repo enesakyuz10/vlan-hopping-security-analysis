@@ -1,0 +1,5 @@
+﻿Dosya,Toplam_Paket,Normal_Tek_8021Q,Cift_Etiketli_Anomali,DTP_Kontrol_Riski,Eski_Cisco_ISL,Etiketsiz_Native_L2,Farkli_VLAN_Sayisi,Isleme_Suresi_ms,Hiz_paket_sn
+DTP.pcapng,2,0,0,2,0,0,0,0.08,26560.4
+isl-2-dot1q.cap,745,297,0,0,381,67,9,9.3,80139.4
+pppoe-over-qinq.pcap,86,0,86,0,0,0,2,0.73,117422.2
+vlan.cap,395,389,0,0,0,6,10,5.42,72875.5

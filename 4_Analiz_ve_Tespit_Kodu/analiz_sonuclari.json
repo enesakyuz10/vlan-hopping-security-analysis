@@ -1,0 +1,97 @@
+{
+  "summaries": [
+    {
+      "Dosya": "DTP.pcapng",
+      "Toplam_Paket": 2,
+      "Normal_Tek_8021Q": 0,
+      "Cift_Etiketli_Anomali": 0,
+      "DTP_Kontrol_Riski": 2,
+      "Eski_Cisco_ISL": 0,
+      "Etiketsiz_Native_L2": 0,
+      "Farkli_VLAN_Sayisi": 0,
+      "Isleme_Suresi_ms": 0.08,
+      "Hiz_paket_sn": 26560.4
+    },
+    {
+      "Dosya": "isl-2-dot1q.cap",
+      "Toplam_Paket": 745,
+      "Normal_Tek_8021Q": 297,
+      "Cift_Etiketli_Anomali": 0,
+      "DTP_Kontrol_Riski": 0,
+      "Eski_Cisco_ISL": 381,
+      "Etiketsiz_Native_L2": 67,
+      "Farkli_VLAN_Sayisi": 9,
+      "Isleme_Suresi_ms": 9.3,
+      "Hiz_paket_sn": 80139.4
+    },
+    {
+      "Dosya": "pppoe-over-qinq.pcap",
+      "Toplam_Paket": 86,
+      "Normal_Tek_8021Q": 0,
+      "Cift_Etiketli_Anomali": 86,
+      "DTP_Kontrol_Riski": 0,
+      "Eski_Cisco_ISL": 0,
+      "Etiketsiz_Native_L2": 0,
+      "Farkli_VLAN_Sayisi": 2,
+      "Isleme_Suresi_ms": 0.73,
+      "Hiz_paket_sn": 117422.2
+    },
+    {
+      "Dosya": "vlan.cap",
+      "Toplam_Paket": 395,
+      "Normal_Tek_8021Q": 389,
+      "Cift_Etiketli_Anomali": 0,
+      "DTP_Kontrol_Riski": 0,
+      "Eski_Cisco_ISL": 0,
+      "Etiketsiz_Native_L2": 6,
+      "Farkli_VLAN_Sayisi": 10,
+      "Isleme_Suresi_ms": 5.42,
+      "Hiz_paket_sn": 72875.5
+    }
+  ],
+  "vlan_counts_by_file": {
+    "DTP.pcapng": {},
+    "isl-2-dot1q.cap": {
+      "111": 33,
+      "222": 33,
+      "333": 33,
+      "444": 33,
+      "555": 33,
+      "666": 33,
+      "777": 33,
+      "888": 33,
+      "999": 33
+    },
+    "pppoe-over-qinq.pcap": {
+      "3704": 86,
+      "2474": 86
+    },
+    "vlan.cap": {
+      "32": 221,
+      "104": 69,
+      "5": 11,
+      "108": 17,
+      "6": 27,
+      "17": 3,
+      "20": 8,
+      "10": 16,
+      "112": 12,
+      "7": 5
+    }
+  },
+  "double_tag_pairs_by_file": {
+    "pppoe-over-qinq.pcap": {
+      "3704->2474": 86
+    }
+  },
+  "metrics": {
+    "total_packets": 1228,
+    "tp": 88,
+    "tn": 1140,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0
+  }
+}
